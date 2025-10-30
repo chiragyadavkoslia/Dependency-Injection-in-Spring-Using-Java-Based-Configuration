@@ -1,0 +1,13 @@
+public class Student {
+    private Course course;
+
+    // Constructor-based injection
+    public Student(Course course) {
+        this.course = course;
+    }
+
+    public void displayStudentInfo() {
+        System.out.println("Student enrolled in:");
+        course.printCourse();
+    }
+}
